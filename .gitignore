@@ -1,0 +1,21 @@
+# Python虚拟环境
+venv/
+.venv/
+
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
